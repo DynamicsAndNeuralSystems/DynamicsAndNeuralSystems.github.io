@@ -2,7 +2,7 @@
 #   headline: "LION made a nice <a href='https://www.youtube.com/watch?v=zQftiTqR86A'>video</a> about Koen and his research."
 
 - date: 30 November 2026
-  headline: "<em>pyspi</em> 3.0.0 is out! A major overhaul: a re-curated library of 231 statistics of pairwise interactions with a bunch of new features, new SPIs, optimizations and accuracy fixes. <a href='https://github.com/DynamicsAndNeuralSystems/pyspi/releases/tag/v3.0.0'>Release notes</a>."
+  headline: "<em>pyspi</em> 3.0.0 is out! A major overhaul: a re-curated library of 231 statistics of pairwise interactions with a bunch of new functionality, new SPIs, optimizations and accuracy fixes. <a href='https://github.com/DynamicsAndNeuralSystems/pyspi/releases/tag/v3.0.0'>Release notes</a>."
 
 - date: 9 September 2026
   headline: "Rishi's paper on how fast-conducting non-local projections shape geometrically constrained cortical dynamics is now published in <em>PLOS Computational Biology</em>: <a href='https://doi.org/10.1371/journal.pcbi.1014673'>Paper</a>."
