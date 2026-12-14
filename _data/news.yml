@@ -1,6 +1,9 @@
 # - date: 18 March 2020
 #   headline: "LION made a nice <a href='https://www.youtube.com/watch?v=zQftiTqR86A'>video</a> about Koen and his research."
 
+- date: 11 December 2026
+  headline: "Congratulations Annie on receiving an AIP NSW Bragg Nomination Award, as the NSW nominee for the Australian Institute of Physics Bragg Gold Medal for the best PhD thesis in physics! This follows her School of Physics Best PhD Thesis Award earlier this year :)"
+
 - date: 30 November 2026
   headline: "<em>pyhctsa</em> 2.0.0 is out! A fresh Python re-implementation of <em>hctsa</em>, now the home of its ongoing development, with 6406 time-series features (240 of them new), plus lots of accuracy fixes and speed-ups. <a href='https://github.com/DynamicsAndNeuralSystems/pyhctsa/releases/tag/v2.0.0'>Release notes</a>."
 
